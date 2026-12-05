@@ -21,7 +21,7 @@
       "@assets/*": ["./src/assets/*"],
       "@components/*": ["./src/components/*"],
       "@pages/*": ["./src/pages/*"],
-      "@utils/*": ["./src/utils/*"],
+      "@utilities/*": ["./src/utilities/*"],
       "~/*": ["./src/*"]
     }
   }
